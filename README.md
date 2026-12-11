@@ -14,6 +14,8 @@ Fan-made Power of Chaos style game. This page hosts the game updates ([Releases]
 
 Open the **[latest release](https://github.com/captainmate/YGO-PC-Patches/releases/latest)** and, under **Assets**, download **`patches_b2.zip`**. Do not extract it.
 
+This one zip already contains **all patches** (1 to the newest) – you do not need to download the patches of the older releases one by one. Single `patch_N.pck` files do not work on their own: the game only accepts the whole chain, with no patch missing.
+
 ### 2. Install – the easy way (inside the game)
 
 1. Start the game.
@@ -52,6 +54,8 @@ A játék **minden indításkor magától frissít** (internet kell hozzá). Ha 
 ### 1. Letöltés
 
 Nyisd meg a **[legutóbbi kiadást](https://github.com/captainmate/YGO-PC-Patches/releases/latest)**, és az **Assets** alatt töltsd le a **`patches_b2.zip`** fájlt. Ne csomagold ki.
+
+Ez az egy zip már **az összes patchet** tartalmazza (az 1.-től a legújabbig) – a régebbi kiadások patchjeit nem kell egyenként letöltened. Az önálló `patch_N.pck` fájlok egyedül nem működnek: a játék csak a teljes láncot fogadja el, hiányzó patch nélkül.
 
 ### 2. Telepítés – egyszerű mód (a játékon belül)
 
